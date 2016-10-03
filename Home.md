@@ -20,7 +20,7 @@ Stable: [`3.0.0`](https://github.com/IvanChou/aliyun-oss-support/releases/latest
 
 ## 插件使用
 
-详细使用方式: [Quick start](https://github.com/IvanChou/aliyun-oss-support/wiki/Quick-start)
+关于插件使用方式的 Wiki: [Quick start](https://github.com/IvanChou/aliyun-oss-support/wiki/Quick-start)
 
 ### 下载
 
@@ -42,7 +42,7 @@ Stable: [`3.0.0`](https://github.com/IvanChou/aliyun-oss-support/releases/latest
 
 ## 启用图片服务
 
-关于图片服务的详细文档: [How to use Image Service](https://github.com/IvanChou/aliyun-oss-support/wiki/How-to-use-Image-Service)
+关于插件中图片服务的 Wiki: [How to use Image Service](https://github.com/IvanChou/aliyun-oss-support/wiki/How-to-use-Image-Service)
 
 通常使用中,你不需要特别的去了解它。如果你对插件预设的图片处理规则不满意,或者你需要给图片加水印,可以参看这篇说明
 
@@ -68,3 +68,4 @@ https://github.com/IvanChou/aliyun-oss-support/blob/master/CHANGELOG.md
 ## 开源协议
 
 BSD
+
