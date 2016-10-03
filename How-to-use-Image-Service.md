@@ -82,7 +82,7 @@ WordPress 在生成缩略图的时候，会记录生成图片的尺寸信息，�
 
 ![屏幕快照 2016-10-03 下午2.09.35](https://img.ichou.cn/assets/9227d61111136cfb095c41b6f8e1f4b4.png)
 
-上图样式规则文件下载 http://chou.oss-cn-hangzhou.aliyuncs.com/assets/Aliyun%20IMG%20Rules.txt 另存后导入即可
+上图样式规则 http://chou.oss-cn-hangzhou.aliyuncs.com/assets/Aliyun%20IMG%20Rules.txt 另存后导入即可
 
 ### 图片预设样式使用场景
 
