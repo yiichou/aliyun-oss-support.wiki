@@ -4,7 +4,7 @@
 
 ## 当前版本
 
-Stable: [`3.0.x`](https://github.com/IvanChou/aliyun-oss-support/releases/latest)
+Stable: [`3.1.x`](https://github.com/IvanChou/aliyun-oss-support/releases/latest)
 
 ## 插件特色
 
