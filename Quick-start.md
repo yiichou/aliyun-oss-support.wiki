@@ -27,7 +27,7 @@
 
 根据提示配置即可
 
-更多关于 图片服务 的使用，请参照 [图片服务详解]()
+更多关于 图片服务 的使用，请参照 [图片服务详解](https://github.com/IvanChou/aliyun-oss-support/wiki/How-to-use-Image-Service)
 
 ## 卸载
 
