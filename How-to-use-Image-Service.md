@@ -79,15 +79,18 @@ https://stc.ichou.cn/blog/test/2016/09/dlanham-HedgehogsMushrooms.jpg?x-oss-proc
   
   推荐设置 限定宽高，按长边缩放，高宽同 WordPress 后台多媒体设置
 
+- **full** 全尺寸图片
+
+  推荐设置 不需要缩放处理，因启用「原图保护」时原图不可访问而需要
+
 参考样式：
 
-![屏幕快照 2016-10-03 下午2.09.35](https://img.ichou.cn/assets/9227d61111136cfb095c41b6f8e1f4b4.png)
+![oss-image-styles-sample](https://stc.ichou.cn/assets/oss-image-styles.png)
 
-上图样式规则 http://chou.oss-cn-hangzhou.aliyuncs.com/assets/Aliyun%20IMG%20Rules.txt 另存后导入即可
+上图样式规则 https://stc.ichou.cn/assets/export.txt.json 另存后导入即可
 
 ### 总结
 
 这些规则是可以随时修改的，比如切换主题后，如果 特色图片 尺寸与之前不一致，修改 post-thumbnail 样式的规则即可完成对老文章的适配。
 
 使用图片预设样式可以最大限度的利用阿里云 OSS 图片服务的各种特性，缺点是配置起来略微复杂，各位可以按需选用
-
