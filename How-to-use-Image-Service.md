@@ -85,7 +85,7 @@ https://stc.ichou.cn/blog/test/2016/09/dlanham-HedgehogsMushrooms.jpg?x-oss-proc
 
 参考样式：
 
-![oss-image-styles-sample](https://stc.ichou.cn/assets/oss-image-styles.jpg)
+![oss-image-styles-sample](https://stc.ichou.cn/assets/oss-image-styles.png)
 
 上图样式规则 https://stc.ichou.cn/assets/export.txt.json 另存后导入即可
 
