@@ -21,3 +21,29 @@ Aliyun IMG 就是为了解决这类问题而出现的，它可以通过在图片
 ![](https://ws1.sinaimg.cn/large/006pIUL1gy1ftndo09k8wj30k80e9q4r.jpg)
 
 需要注意的是，启用『图片服务』之后，插件不再会上传 WordPress 生成的缩略图到 OSS 中，但是服务器上依旧有保留各尺寸的缩略图
+
+## 图片预设样式
+
+### 什么是预设样式
+
+启用『图片服务』后，WordPress 中的图片地址会变成如下形式：
+
+```
+https://yourhost/2016/12/001.jpg?x-oss-process=image/resize,m_fill,h_357,w_480
+```
+
+可以看到，图片尺寸是显式的出现在图片 Url 里面，使得图片 Url 看上去很长，不甚美观。另一方面，当我们修改 WordPress 的图片尺寸设置或者更换主题的时候，会发现之前被引用的图片还是老的尺寸参数，这便是在 Url 硬编码图片尺寸导致的。
+
+阿里云的图片服务中，还有一项『[图片样式](https://help.aliyun.com/document_detail/48884.html?spm=5176.8466084.image-manage.3.29601450R9XbIo)』的功能，用预定义的图片样式来代替显式的 Url 参数，使用后图片的 Url 变成了：
+
+```
+https://yourhost/blog/test/2016/12/001.jpg?x-oss-process=style/medium
+```
+
+### 启用预设样式
+
+![](https://ws1.sinaimg.cn/large/006pIUL1gy1ftnecjxkw3j30o402zq3d.jpg)
+
+勾选『图片预设样式』后，会出现『点击下载图片样式配置文件』的链接，将配置文件下载下来导入到阿里云上即可
+
+![](https://ws1.sinaimg.cn/large/006pIUL1gy1ftnefflwi9j30jr0hbgnu.jpg)
