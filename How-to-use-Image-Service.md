@@ -12,7 +12,9 @@ Aliyun IMG 就是为了解决这类问题而出现的，它可以通过在图片
 
 **因此，强烈推荐使用 图片服务 ，这才是本插件的精髓**ヾ(=^▽^=)ノ
 
---------
+
+***
+
 
 ## 启用图片服务
 
@@ -21,6 +23,10 @@ Aliyun IMG 就是为了解决这类问题而出现的，它可以通过在图片
 ![](https://ws1.sinaimg.cn/large/006pIUL1gy1ftndo09k8wj30k80e9q4r.jpg)
 
 需要注意的是，启用『图片服务』之后，插件不再会上传 WordPress 生成的缩略图到 OSS 中，但是服务器上依旧有保留各尺寸的缩略图
+
+
+***
+
 
 ## 图片预设样式
 
@@ -48,6 +54,10 @@ https://yourhost/2016/12/001.jpg?x-oss-process=style/medium
 
 ![](https://ws1.sinaimg.cn/large/006pIUL1gy1ftnefflwi9j30jr0hbgnu.jpg)
 
+
+***
+
+
 ## 原图保护
 
 阿里云 OSS 提供了原图保护功能，需要先在阿里云控制台开启
@@ -61,6 +71,10 @@ https://yourhost/2016/12/001.jpg?x-oss-process=style/full
 ```
 
 这样的链接，full 是一个特殊的样式，它不会对图片进行缩放处理，但是你可以通过配置让它给图片加上水印
+
+
+***
+
 
 ## 自定义分割符
 
