@@ -37,13 +37,42 @@ https://yourhost/2016/12/001.jpg?x-oss-process=image/resize,m_fill,h_357,w_480
 阿里云的图片服务中，还有一项『[图片样式](https://help.aliyun.com/document_detail/48884.html?spm=5176.8466084.image-manage.3.29601450R9XbIo)』的功能，用预定义的图片样式来代替显式的 Url 参数，使用后图片的 Url 变成了：
 
 ```
-https://yourhost/blog/test/2016/12/001.jpg?x-oss-process=style/medium
+https://yourhost/2016/12/001.jpg?x-oss-process=style/medium
 ```
 
 ### 启用预设样式
 
-![](https://ws1.sinaimg.cn/large/006pIUL1gy1ftnecjxkw3j30o402zq3d.jpg)
+![](https://ws1.sinaimg.cn/large/006pIUL1gy1ftnehbcod8j30og03twf4.jpg)
 
 勾选『图片预设样式』后，会出现『点击下载图片样式配置文件』的链接，将配置文件下载下来导入到阿里云上即可
 
 ![](https://ws1.sinaimg.cn/large/006pIUL1gy1ftnefflwi9j30jr0hbgnu.jpg)
+
+## 原图保护
+
+阿里云 OSS 提供了原图保护功能，需要先在阿里云控制台开启
+
+![](https://ws1.sinaimg.cn/large/006pIUL1gy1ftnejfulaoj30g608p0tu.jpg)
+
+开启后，不能再通过 OSS 链接访问原图，而是会通过
+
+```
+https://yourhost/2016/12/001.jpg?x-oss-process=style/full
+```
+
+这样的链接，full 是一个特殊的样式，它不会对图片进行缩放处理，但是你可以通过配置让它给图片加上水印
+
+## 自定义分割符
+
+前文的图片 Url 里都出现了 `?x-oss-process=` 这样的参数，这是阿里云图片服务默认的规则，阿里云还提供另外几种可选的分割符
+
+![](https://ws1.sinaimg.cn/large/006pIUL1gy1ftnerkd8xqj30xg05f74s.jpg)
+
+此功能需要阿里云控制台和插件两边都做相应的配置才可生效，启用后图片 Url 如：
+
+```
+https://yourhost/2016/12/001.jpg@!medium
+```
+
+
+
