@@ -23,6 +23,16 @@
 
 ![](https://github.com/IvanChou/aliyun-oss-support/raw/master/screenshot.png)
 
+#### 使用阿里云内网
+
+如果你使用的 ECS 与 OSS 在同一区域，可以开启内网传输，节约流量
+
+勾选『区域/数据节点』下的 『内网』选项即可
+
+#### 使用自定义/CDN 域名
+
+『Bucket 域名/Bucket Host』一项可以设置为你的 OSS 自定义域名或 CDN 域名，它仅仅是用来生成文件 Url 的，上传等操作并不依赖它
+
 ### 图片服务
 
 根据提示配置即可
