@@ -4,4 +4,5 @@
 
 - [快速安装](https://github.com/IvanChou/aliyun-oss-support/wiki/Quick-start)
 - [配置 OSS 图片服务](https://github.com/IvanChou/aliyun-oss-support/wiki/How-to-use-Image-Service)
+- [启用插件导致老文件无法访问]（https://github.com/IvanChou/aliyun-oss-support/wiki/How-to-handle-old-images）
 
