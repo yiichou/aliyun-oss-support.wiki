@@ -27,4 +27,11 @@
     ```
     然后设置回源地址为 `http://your-site.com/blog/image.jpg` 即可
 
-    
+### 2. 手动上传文件
+
+如果不想设置回源，或者使用了自定义目录不方便设置回源，直接把缺失的文件上传到 OSS 上对应的目录即可
+
+### 3. 设置 Exclude 目录
+
+[3.2.3](https://github.com/IvanChou/aliyun-oss-support/releases/tag/3.2.3) 以后的版本在高级选项里面加入了 Exclude 选项，你可以编写对应的**正则表达式**来排出老文件，让对老文件的请求依旧落到服务器上。
+
