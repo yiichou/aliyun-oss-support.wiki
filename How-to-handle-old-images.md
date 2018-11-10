@@ -14,18 +14,27 @@
 
 ### 1. 设置 OSS 回源
 
-- 当插件「存储路径/Storage Path」设置为 `/wp-content/uploads`, `/uploads`, `/` 或者空时
+#### 1.1 当插件「存储路径/Storage Path」设置为 `/wp-content/uploads`, `/uploads`, `/` 或者空时
 
-    ![](https://ws1.sinaimg.cn/large/006pIUL1gy1fwzjiw8650j30iu0m8q7i.jpg)
+![](https://ws1.sinaimg.cn/large/006pIUL1gy1fwzjiw8650j30iu0m8q7i.jpg)
 
-- 当插件「存储路径/Storage Path」为自定义路径时
+#### 1.2 当插件「存储路径/Storage Path」为自定义路径时
 
-    目前只能通过在服务器上 `ln -s` 来实现回源目录的映射，比如我的「存储路径」为 `blog/`， WordPress 目录是 `/www/wordpress/`, 对应的命令可以是：
+比如「存储路径」为 `blog/`， WordPress 目录是 `/www/wordpress/`，回源地址为：`http://your-site.com/blog/image.jpg`
 
-    ```shell
-    ln -s /www/wordpress/wp-content/uploads /www/wordpress/blog
-    ```
-    然后设置回源地址为 `http://your-site.com/blog/image.jpg` 即可
+- 方法一：设置 Nginx 规则 (Apache 同理)
+
+```
+location /blog {
+    root  /www/wordpress/wp-content/uploads
+}
+```
+
+- 方法二：通过 `ln -s` 来实现回源目录的映射，, 对应的命令是：
+
+```shell
+ln -s /www/wordpress/wp-content/uploads /www/wordpress/blog
+```
 
 ### 2. 手动上传文件
 
