@@ -16,6 +16,12 @@
 
 #### 1.1 当插件「存储路径/Storage Path」设置为 `/wp-content/uploads`, `/uploads`, `/` 或者空时
 
+| 插件「存储路径」| 回源地址 host | 回源地址 path | 文件名前缀（可选）|
+| --- | --- | --- | --- |
+| wp-content/uploads | your-site.com |  | /wp-content/uploads |
+| uploads | your-site.com | wp-content/ | /uploads |
+| / or empty | your-site.com | wp-content/uploads/ |  |
+
 ![](https://ws1.sinaimg.cn/large/006pIUL1gy1fwzjiw8650j30iu0m8q7i.jpg)
 
 #### 1.2 当插件「存储路径/Storage Path」为自定义路径时
