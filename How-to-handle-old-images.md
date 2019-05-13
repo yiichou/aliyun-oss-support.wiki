@@ -22,8 +22,6 @@
 | uploads | your-site.com | wp-content/ | /uploads |
 | / or empty | your-site.com | wp-content/uploads/ |  |
 
-![](https://ws1.sinaimg.cn/large/006pIUL1gy1fwzjiw8650j30iu0m8q7i.jpg)
-
 #### 1.2 当插件「存储路径/Storage Path」为自定义路径时
 
 比如「存储路径」为 `blog/`， WordPress 目录是 `/www/wordpress/`，回源地址为：`http://your-site.com/blog/image.jpg`
