@@ -16,19 +16,22 @@
 
 #### 1.1 当插件「存储路径/Storage Path」设置为以下情况时
 
-| 插件「存储路径」| 回源地址 host | 回源地址 path | 文件名前缀（可选）|
+| 插件「存储路径」| 回源 host | 回源 path | 文件名前缀（可选）|
 | --- | --- | --- | --- |
-| wp-content/uploads | your-site.com |  | /wp-content/uploads |
+| / or [empty] | your-site.com | wp-content/uploads/ |  |
 | uploads | your-site.com | wp-content/ | /uploads |
-| / or empty | your-site.com | wp-content/uploads/ |  |
+| wp-content/uploads | your-site.com |  | /wp-content/uploads |
+
 
 #### 1.2 当插件「存储路径/Storage Path」为自定义路径时
 
 比如「存储路径」为 `blog/`， WordPress 目录是 `/www/wordpress/`
 
-则此时回源url为：`http://your-site.com/blog/image.jpg`
+回源请求的 url 则为：`http://your-site.com/blog/image.jpg`
 
 文件实际位置则是：`/www/wordpress/wp-content/uploads/image.jpg`
+
+此时无法只通过 OSS 后台的设置实现回源，需要搭配以下两种方法之一来完成
 
 - 方法一：设置 Nginx 规则 (Apache 同理)
 
@@ -38,7 +41,7 @@ location /blog {
 }
 ```
 
-- 方法二：通过 `ln -s` 来实现回源目录的映射，, 对应的命令是：
+- 方法二：通过 `ln -s` 来实现回源目录的软链接, 对应的命令是：
 
 ```shell
 ln -s /www/wordpress/wp-content/uploads /www/wordpress/blog
