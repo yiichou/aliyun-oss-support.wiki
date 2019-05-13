@@ -24,7 +24,11 @@
 
 #### 1.2 当插件「存储路径/Storage Path」为自定义路径时
 
-比如「存储路径」为 `blog/`， WordPress 目录是 `/www/wordpress/`，回源地址为：`http://your-site.com/blog/image.jpg`
+比如「存储路径」为 `blog/`， WordPress 目录是 `/www/wordpress/`
+
+则此时回源url为：`http://your-site.com/blog/image.jpg`
+
+文件实际位置则是：`/www/wordpress/wp-content/uploads/image.jpg`
 
 - 方法一：设置 Nginx 规则 (Apache 同理)
 
